@@ -1,25 +1,37 @@
 # TJ NOVA LTD
 
-**London-based AI infrastructure, developer tooling & product design studio.**  
+**London-based AI infrastructure, developer tooling & public-good software studio.**  
 Registered in England & Wales · Company No. `17308318` · D-U-N-S `234953299`  
 124-128 City Road, London EC1V 2NX, United Kingdom  
 Website: **[tjnovaltd.com](https://tjnovaltd.com/)** · Live AI Status Radar: **[t-j.live](https://t-j.live/)** · Contact: `info@tjnovaltd.com`
 
 ---
 
-## Open-Source Developer Tools (MIT · Zero-Dependency · Ready to Run)
+## Free Public-Good Browser Apps (0 Bytes Uploaded · Zero Sign-Up · Free Forever)
 
-Every tool below ships with automated CI tests, zero hidden telemetry, and copy-paste quick starts (CLI, PyPI, GitHub Actions, MCP Servers, or offline browser demos).
+Practical tools built to genuinely help everyday people — nurses, shift workers, job seekers, households, and people managing sensitive digestion. Everything runs 100% locally inside your browser memory with zero tracking and MIT-licensed source code.
+
+| Free App | Who It Helps | Try Instantly (Free) | Source & Tests |
+|---|---|---|---|
+| **ShiftRest** | Night-shift nurses, doctors, firefighters, drivers & rotating workers — science-backed anchor sleep windows, caffeine cutoffs & `.ics` export | [**Open ShiftRest**](https://tj-nova-ltd.github.io/shiftrest/) | [`tj-nova-ltd/shiftrest`](https://github.com/tj-nova-ltd/shiftrest) (60 tests) |
+| **Parsed** | Job seekers — instant 0–100 ATS resume score, auto-rejection triggers & JD keyword gap check without uploading your private resume | [**Open Parsed**](https://tj-nova-ltd.github.io/parsed/) | [`tj-nova-ltd/parsed`](https://github.com/tj-nova-ltd/parsed) (63 tests) |
+| **SubAudit** | Everyday households — drop bank/card CSVs locally to uncover forgotten recurring subscriptions & true annual burn rate | [**Open SubAudit**](https://tj-nova-ltd.github.io/subaudit/) | [`tj-nova-ltd/subaudit`](https://github.com/tj-nova-ltd/subaudit) (126 tests) |
+| **FODMAP Helper** | People managing IBS & sensitive digestion — offline trilingual (EN / 中文 / UK) Low / Moderate / High FODMAP food & portion guide *(educational reference)* | [**Open FODMAP Helper**](https://tj-nova-ltd.github.io/fodmap-helper/) | [`tj-nova-ltd/fodmap-helper`](https://github.com/tj-nova-ltd/fodmap-helper) |
+| **Browser Color Lab** | Photographers & designers — client-side CIE L\*a\*b\* film tone transfer + WebGL2 3D `.cube` LUTs (12 MIT cinema presets) | [**Open Color Lab**](https://tj-nova-ltd.github.io/browser-color-lut-privacy-kit/) | [`tj-nova-ltd/browser-color-lut-privacy-kit`](https://github.com/tj-nova-ltd/browser-color-lut-privacy-kit) |
+
+---
+
+## Open-Source Developer & AI Infrastructure Tools (MIT · Zero-Dependency · CI Verified)
 
 | Project | What It Solves | Quick Start | Ecosystem |
 |---|---|---|---|
 | [**`chroma-gate`**](https://github.com/tj-nova-ltd/chroma-gate) | Stop shipping purple-gradient AI slop — OKLab/OKLCH + APCA perceptual contrast linter, auto-fix foreground suggestions & 10 editorial palettes | `pip install chroma-gate` | **PyPI** · **MCP Server** · GitHub Action · Skill |
-| [**`free-llm-router`**](https://github.com/tj-nova-ltd/free-llm-router) | Turn free-tier LLM APIs (NVIDIA NIM, Groq, OpenRouter `:free`, Gemini, Cohere, Cerebras) into one resilient OpenAI-compatible local endpoint with tiered 429 cooldown failover | `pip install llm-cooldown-router` | **PyPI** · OpenAI Proxy · SSE · Docker |
+| [**`web-prompt-guard`**](https://github.com/tj-nova-ltd/web-prompt-guard) | Strip hidden CSS/HTML comments, invisible Unicode tag smuggling & bilingual indirect prompt injections before untrusted web data enters an AI agent | `pip install web-prompt-guard` | **PyPI** · **MCP Server** · GitHub Action · Skill |
+| [**`free-llm-router`**](https://github.com/tj-nova-ltd/free-llm-router) | Turn free-tier LLM APIs (NVIDIA NIM, Groq, OpenRouter `:free`, Gemini, Cohere, Cerebras) into one resilient OpenAI-compatible local proxy with 60s/8h/72h 429 failover | `pip install llm-cooldown-router` | **PyPI** · OpenAI Proxy · SSE · Docker |
 | [**`claude-code-house-rules`**](https://github.com/tj-nova-ltd/claude-code-house-rules) | Stdlib Python guardrails for Claude Code: block hanging Bash commands, keep `MEMORY.md` inside load limits, inject rules by topic & repair broken transcripts | `./install.sh --dry-run` | Claude Code Hooks · Python stdlib |
 | [**`roughcut`**](https://github.com/tj-nova-ltd/roughcut) | Turn a folder of AI-generated video shots into a finished cut: dialogue-safe VAD trims, J/L cuts, audio crossfades, `-14 LUFS` mastering & frame QC (`ffmpeg` only) | `pip install roughcut` | **PyPI** · CLI · FFmpeg Pipeline |
-| [**`web-sentinel`**](https://github.com/tj-nova-ltd/web-sentinel) | One auditable policy for AI crawlers (allow AI search, block training scrapers), injection defense, rate limits & security headers across Node, Next.js, Cloudflare Workers & Nginx | `npm i github:tj-nova-ltd/web-sentinel` | Node · Next.js · CF Workers · Nginx |
-| [**`swiftui-ship-gate`**](https://github.com/tj-nova-ltd/swiftui-ship-gate) | Catch App Store rejections in 2 seconds before `xcodebuild archive`: pure-Python `ITMS-90717` alpha AppIcon check, StoreKit 2, Guideline `5.1.1(v)` Delete Account & Dynamic Island clipping | `pip install swiftui-ship-gate` | **PyPI** · **SARIF 2.1.0** · GitHub Action · Skill |
-| [**`browser-color-lut-privacy-kit`**](https://github.com/tj-nova-ltd/browser-color-lut-privacy-kit) | Zero-upload browser CIE L\*a\*b\* color transfer engine, WebGL2 3D `.cube` LUT shader pipeline, **12 MIT cinema LUTs** & live offline browser lab | [**Try Live in Browser (0 Bytes Uploaded)**](https://tj-nova-ltd.github.io/browser-color-lut-privacy-kit/) | **GitHub Pages Lab** · WebGL2 · 12 `.cube` LUTs |
+| [**`web-sentinel`**](https://github.com/tj-nova-ltd/web-sentinel) | One auditable policy for AI crawlers (allow AI search, block training scrapers), injection defense, rate limits & security headers across Node, Next.js, CF Workers & Nginx | `npm i github:tj-nova-ltd/web-sentinel` | Node · Next.js · CF Workers · Nginx |
+| [**`swiftui-ship-gate`**](https://github.com/tj-nova-ltd/swiftui-ship-gate) | Catch App Store rejections in 2 seconds before `xcodebuild archive`: pure-Python `ITMS-90717` alpha AppIcon check, StoreKit 2, Guideline `5.1.1(v)` & Dynamic Island clipping | `pip install swiftui-ship-gate` | **PyPI** · **SARIF 2.1.0** · GitHub Action · Skill |
 | [**`geo-llms-audit-spec`**](https://github.com/tj-nova-ltd/geo-llms-audit-spec) | 0–100 GEO / AI Search visibility auditor (`robots.txt` search vs. training bots, `/llms.txt`, JSON-LD) with one-command `--fix-pack` generator | `pip install geo-llms-audit` | **PyPI** · **MCP Server** · GitHub Action |
 | [**`ship-gates`**](https://github.com/tj-nova-ltd/ship-gates) | Pre-deploy linter for static sites: detects leaked `.env`/`.git` files behind catch-all 200 routes, `robots.txt` traps, dead links & broken favicons | `pip install ship-gates` | **PyPI** · CLI · GitHub Action |
 | [**`tj-stock-commercial-samples`**](https://github.com/tj-nova-ltd/tj-stock-commercial-samples) | 10 free evaluation 4K/2K stock samples (zero recognizable faces or trademarks) + Schema.org `ImageObject(Licensable)` validator | `python tools/validate_licensable_schema.py schema/imageobject-licensable-template.json` | Schema.org · JSON-LD · 4K Samples |
@@ -44,4 +56,4 @@ Every tool below ships with automated CI tests, zero hidden telemetry, and copy-
 
 ---
 
-Issues, feature requests, and pull requests are welcome across all open-source repositories. If any of these tools save your team time, leaving a ⭐ helps other developers discover them!
+Issues, feature requests, and pull requests are welcome across all repositories. If any of these free tools help you or your team, leaving a ⭐ helps more people find them!
