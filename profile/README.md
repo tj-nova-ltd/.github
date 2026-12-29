@@ -7,33 +7,40 @@ Website: **[tjnovaltd.com](https://tjnovaltd.com/)** · Live AI Status Radar: **
 
 ---
 
-## Free Public-Good Browser Apps (0 Bytes Uploaded · Zero Sign-Up · Free Forever)
+## Free Public-Good Browser Apps & Live Radars (0 Bytes Uploaded · Zero Sign-Up · Free Forever)
 
-Practical tools built to genuinely help everyday people — nurses, shift workers, job seekers, households, and people managing sensitive digestion. Everything runs 100% locally inside your browser memory with zero tracking and MIT-licensed source code.
+Practical tools built to genuinely help everyday people, makers, students, shift workers, job seekers, and developers. Every personal utility runs **100% locally inside your browser memory** with zero uploads, zero tracking, and MIT-licensed source code.
 
-| Free App | Who It Helps | Try Instantly (Free) | Source & Tests |
+| Free App / Radar | Who It Helps | Try Instantly (Free) | Source & Verification |
 |---|---|---|---|
 | **ShiftRest** | Night-shift nurses, doctors, firefighters, drivers & rotating workers — science-backed anchor sleep windows, caffeine cutoffs & `.ics` export | [**Open ShiftRest**](https://tj-nova-ltd.github.io/shiftrest/) | [`tj-nova-ltd/shiftrest`](https://github.com/tj-nova-ltd/shiftrest) (60 tests) |
 | **Parsed** | Job seekers — instant 0–100 ATS resume score, auto-rejection triggers & JD keyword gap check without uploading your private resume | [**Open Parsed**](https://tj-nova-ltd.github.io/parsed/) | [`tj-nova-ltd/parsed`](https://github.com/tj-nova-ltd/parsed) (63 tests) |
 | **SubAudit** | Everyday households — drop bank/card CSVs locally to uncover forgotten recurring subscriptions & true annual burn rate | [**Open SubAudit**](https://tj-nova-ltd.github.io/subaudit/) | [`tj-nova-ltd/subaudit`](https://github.com/tj-nova-ltd/subaudit) (126 tests) |
-| **FODMAP Helper** | People managing IBS & sensitive digestion — offline trilingual (EN / 中文 / UK) Low / Moderate / High FODMAP food & portion guide *(educational reference)* | [**Open FODMAP Helper**](https://tj-nova-ltd.github.io/fodmap-helper/) | [`tj-nova-ltd/fodmap-helper`](https://github.com/tj-nova-ltd/fodmap-helper) |
-| **Browser Color Lab** | Photographers & designers — client-side CIE L\*a\*b\* film tone transfer + WebGL2 3D `.cube` LUTs (12 MIT cinema presets) | [**Open Color Lab**](https://tj-nova-ltd.github.io/browser-color-lut-privacy-kit/) | [`tj-nova-ltd/browser-color-lut-privacy-kit`](https://github.com/tj-nova-ltd/browser-color-lut-privacy-kit) |
+| **FODMAP Helper** | People managing IBS & sensitive digestion — offline trilingual (EN / 中文 / UK) Low / Moderate / High FODMAP food & portion guide *(educational reference)* | [**Open FODMAP Helper**](https://tj-nova-ltd.github.io/fodmap-helper/) | [`tj-nova-ltd/fodmap-helper`](https://github.com/tj-nova-ltd/fodmap-helper) (62 foods) |
+| **Deck Finisher** | Presenters, teachers & teams — convert a plain-text Markdown outline into a real, editable 16:9 OOXML `.pptx` that opens cleanly in PowerPoint, Keynote & WPS | [**Open Deck Finisher**](https://tj-nova-ltd.github.io/deck-finisher/) | [`tj-nova-ltd/deck-finisher`](https://github.com/tj-nova-ltd/deck-finisher) (4 themes · 3 langs) |
+| **Craftworth** | Handmade makers & Etsy/Shopify sellers — uncover your true take-home hourly wage after platform fees, overhead & packaging, and reverse-solve sustainable prices | [**Open Craftworth**](https://tj-nova-ltd.github.io/craftworth/) | [`tj-nova-ltd/craftworth`](https://github.com/tj-nova-ltd/craftworth) (58 tests) |
+| **ReviewLens** | Indie makers & product teams — paste CSV or raw product/app reviews locally to cluster complaints, extract `"I wish..."` requests & rank star-rating drag | [**Open ReviewLens**](https://tj-nova-ltd.github.io/reviewlens/) | [`tj-nova-ltd/reviewlens`](https://github.com/tj-nova-ltd/reviewlens) (88 tests) |
+| **Tiebreaker** | Anyone facing tough choices (job offers, homes, architecture RFPs) — weighted decision matrix with sensitivity math showing the exact tipping point that flips `#1` | [**Open Tiebreaker**](https://tj-nova-ltd.github.io/tiebreaker/) | [`tj-nova-ltd/tiebreaker`](https://github.com/tj-nova-ltd/tiebreaker) (49 tests) |
+| **Browser Color Lab** | Photographers & designers — client-side CIE L\*a\*b\* film tone transfer + WebGL2 3D `.cube` LUTs (12 MIT cinema presets) | [**Open Color Lab**](https://tj-nova-ltd.github.io/browser-color-lut-privacy-kit/) | [`tj-nova-ltd/browser-color-lut-privacy-kit`](https://github.com/tj-nova-ltd/browser-color-lut-privacy-kit) (12 `.cube` LUTs) |
+| **MCP Watchtower** | AI engineers — continuous public health scores (**ALIVE** / **FADING** / **DEAD**), graveyard index & SVG badges tracking **2,636+ MCP servers** | [**Open Watchtower**](https://tj-nova-ltd.github.io/mcp-watchtower/) | [`tj-nova-ltd/mcp-watchtower`](https://github.com/tj-nova-ltd/mcp-watchtower) (2,636 servers) |
 
 ---
 
-## Open-Source Developer & AI Infrastructure Tools (MIT · Zero-Dependency · CI Verified)
+## Open-Source Developer & AI Infrastructure Tools (MIT · Zero-Dependency · 9 PyPI Packages)
 
 | Project | What It Solves | Quick Start | Ecosystem |
 |---|---|---|---|
 | [**`chroma-gate`**](https://github.com/tj-nova-ltd/chroma-gate) | Stop shipping purple-gradient AI slop — OKLab/OKLCH + APCA perceptual contrast linter, auto-fix foreground suggestions & 10 editorial palettes | `pip install chroma-gate` | **PyPI** · **MCP Server** · GitHub Action · Skill |
 | [**`web-prompt-guard`**](https://github.com/tj-nova-ltd/web-prompt-guard) | Strip hidden CSS/HTML comments, invisible Unicode tag smuggling & bilingual indirect prompt injections before untrusted web data enters an AI agent | `pip install web-prompt-guard` | **PyPI** · **MCP Server** · GitHub Action · Skill |
 | [**`free-llm-router`**](https://github.com/tj-nova-ltd/free-llm-router) | Turn free-tier LLM APIs (NVIDIA NIM, Groq, OpenRouter `:free`, Gemini, Cohere, Cerebras) into one resilient OpenAI-compatible local proxy with 60s/8h/72h 429 failover | `pip install llm-cooldown-router` | **PyPI** · OpenAI Proxy · SSE · Docker |
-| [**`claude-code-house-rules`**](https://github.com/tj-nova-ltd/claude-code-house-rules) | Stdlib Python guardrails for Claude Code: block hanging Bash commands, keep `MEMORY.md` inside load limits, inject rules by topic & repair broken transcripts | `./install.sh --dry-run` | Claude Code Hooks · Python stdlib |
-| [**`roughcut`**](https://github.com/tj-nova-ltd/roughcut) | Turn a folder of AI-generated video shots into a finished cut: dialogue-safe VAD trims, J/L cuts, audio crossfades, `-14 LUFS` mastering & frame QC (`ffmpeg` only) | `pip install roughcut` | **PyPI** · CLI · FFmpeg Pipeline |
-| [**`web-sentinel`**](https://github.com/tj-nova-ltd/web-sentinel) | One auditable policy for AI crawlers (allow AI search, block training scrapers), injection defense, rate limits & security headers across Node, Next.js, CF Workers & Nginx | `npm i github:tj-nova-ltd/web-sentinel` | Node · Next.js · CF Workers · Nginx |
+| [**`ssh-mac-healer`**](https://github.com/tj-nova-ltd/ssh-mac-healer) | Router DHCP shuffled your homelab / Mac mini IPs? Find machines by physical NIC MAC address across Win/macOS/Linux ARP & surgically heal `~/.ssh/config` | `pip install ssh-mac-healer` | **PyPI** · Cross-Platform CLI · Dual-NIC |
+| [**`browser-agent-guard`**](https://github.com/tj-nova-ltd/browser-agent-guard) | Stop CDP / Playwright browser agents from hanging on `"Leave site?"` `beforeunload` modals & coordinate strictly compliant Human-in-the-Loop challenge handoffs | `pip install browser-agent-guard` | **PyPI** · CDP / Playwright · Zero Bypass |
 | [**`swiftui-ship-gate`**](https://github.com/tj-nova-ltd/swiftui-ship-gate) | Catch App Store rejections in 2 seconds before `xcodebuild archive`: pure-Python `ITMS-90717` alpha AppIcon check, StoreKit 2, Guideline `5.1.1(v)` & Dynamic Island clipping | `pip install swiftui-ship-gate` | **PyPI** · **SARIF 2.1.0** · GitHub Action · Skill |
 | [**`geo-llms-audit-spec`**](https://github.com/tj-nova-ltd/geo-llms-audit-spec) | 0–100 GEO / AI Search visibility auditor (`robots.txt` search vs. training bots, `/llms.txt`, JSON-LD) with one-command `--fix-pack` generator | `pip install geo-llms-audit` | **PyPI** · **MCP Server** · GitHub Action |
+| [**`roughcut`**](https://github.com/tj-nova-ltd/roughcut) | Turn a folder of AI-generated video shots into a finished cut: dialogue-safe VAD trims, J/L cuts, audio crossfades, `-14 LUFS` mastering & frame QC (`ffmpeg` only) | `pip install roughcut` | **PyPI** · CLI · FFmpeg Pipeline |
 | [**`ship-gates`**](https://github.com/tj-nova-ltd/ship-gates) | Pre-deploy linter for static sites: detects leaked `.env`/`.git` files behind catch-all 200 routes, `robots.txt` traps, dead links & broken favicons | `pip install ship-gates` | **PyPI** · CLI · GitHub Action |
+| [**`claude-code-house-rules`**](https://github.com/tj-nova-ltd/claude-code-house-rules) | Stdlib Python guardrails for Claude Code: block hanging Bash commands, keep `MEMORY.md` inside load limits, inject rules by topic & repair broken transcripts | `./install.sh --dry-run` | Claude Code Hooks · Python stdlib |
+| [**`web-sentinel`**](https://github.com/tj-nova-ltd/web-sentinel) | One auditable policy for AI crawlers (allow AI search, block training scrapers), injection defense, rate limits & security headers across Node, Next.js, CF Workers & Nginx | `npm i github:tj-nova-ltd/web-sentinel` | Node · Next.js · CF Workers · Nginx |
 | [**`tj-stock-commercial-samples`**](https://github.com/tj-nova-ltd/tj-stock-commercial-samples) | 10 free evaluation 4K/2K stock samples (zero recognizable faces or trademarks) + Schema.org `ImageObject(Licensable)` validator | `python tools/validate_licensable_schema.py schema/imageobject-licensable-template.json` | Schema.org · JSON-LD · 4K Samples |
 
 ---
