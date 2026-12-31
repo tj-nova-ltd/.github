@@ -41,7 +41,6 @@ Practical tools built to genuinely help everyday people, makers, students, shift
 | [**`ship-gates`**](https://github.com/tj-nova-ltd/ship-gates) | Pre-deploy linter for static sites: detects leaked `.env`/`.git` files behind catch-all 200 routes, `robots.txt` traps, dead links & broken favicons | `pip install ship-gates` | **PyPI** · CLI · GitHub Action |
 | [**`claude-code-house-rules`**](https://github.com/tj-nova-ltd/claude-code-house-rules) | Stdlib Python guardrails for Claude Code: block hanging Bash commands, keep `MEMORY.md` inside load limits, inject rules by topic & repair broken transcripts | `./install.sh --dry-run` | Claude Code Hooks · Python stdlib |
 | [**`web-sentinel`**](https://github.com/tj-nova-ltd/web-sentinel) | One auditable policy for AI crawlers (allow AI search, block training scrapers), injection defense, rate limits & security headers across Node, Next.js, CF Workers & Nginx | `npm i github:tj-nova-ltd/web-sentinel` | Node · Next.js · CF Workers · Nginx |
-| [**`tj-stock-commercial-samples`**](https://github.com/tj-nova-ltd/tj-stock-commercial-samples) | 10 free evaluation 4K/2K stock samples (zero recognizable faces or trademarks) + Schema.org `ImageObject(Licensable)` validator | `python tools/validate_licensable_schema.py schema/imageobject-licensable-template.json` | Schema.org · JSON-LD · 4K Samples |
 
 ---
 
